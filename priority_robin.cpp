@@ -119,8 +119,9 @@ int main(){
         <<s[i].TAT<<"\t"
         <<s[i].WT<<"\n";
     }
+    //Calculating the average TAT and WT
     cout<<"Average TAT is "<<total_TAT/n<<endl;
-    cout<<"Average WAT is "<<total_WT/n<<endl;
+    cout<<"Average WT is "<<total_WT/n<<endl;
 
     }
 
